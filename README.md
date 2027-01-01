@@ -1,16 +1,36 @@
-## Hi there 👋
+# Ahmad Sbai 🕵️‍♂️
+**Data detective. No dataset is innocent.**
 
-<!--
-**unknownahmad/unknownahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```sql
+SELECT *
+FROM ahmad
+WHERE curiosity = 'too high';
+```
 
-Here are some ideas to get you started:
+| based_in | mood | currently |
+|---|---|---|
+| Barcelona 📍 | `SELECT coffee OR sleep;` | Interrogating real-world data 🔦 |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 Latest verdict
+> **Songs got about 28 seconds shorter in the streaming era.**
+> But faster? Barely: +1 BPM. And louder songs turned out *happier*, not sadder.
+>
+> [Open the case file →](https://github.com/unknownahmad/Did-Streaming-Break-How-Songs-Are-Built-)
+
+### 🗂️ More case files
+
+| The mystery | The evidence |
+|---|---|
+| 👥 Why do people leave a company? | [Follow the clues](https://github.com/unknownahmad/HR-Analytics-Dashboard) |
+| 🏁 Which algorithm finds the root first? | [Watch the race](https://github.com/unknownahmad/numerical-showdown) |
+| 🎤 Were you really in tune? (Be honest.) | [Face the truth](https://github.com/unknownahmad/pitch_analyzer) |
+
+### 🧰 Detective kit
+`Python` `SQL` `PostgreSQL` `Streamlit` `Power BI`
+
+### ⚠️ Known issues
+- Asks "but why?" after every chart.
+- Trusts no column until it's been checked for nulls.
+
+### 📬 `INSERT INTO inbox VALUES ('your mystery');`
+[LinkedIn](www.linkedin.com/in/ahmadsbai) · [Website](https://ahmadsbai.com/)
