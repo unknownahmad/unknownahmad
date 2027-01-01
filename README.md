@@ -1,3 +1,4 @@
+![Ahmad's data detective office](detective-office.svg)
 # Ahmad Sbai 🕵️‍♂️
 **Data detective. No dataset is innocent.**
 
